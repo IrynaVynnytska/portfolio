@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="mainContent">
+    <header class="section sec1 header active" id="home">
+        <div class="headerContent">
+            <div class="leftHeader">
+                <div class="headerShape"></div>
+                <div class="img">
+                    <img src="img/hero.JPG" alt="image">
+                </div>
+            </div>
+            <div class="rightHeader">
+                <h1 class="name">
+                    Hi, I am <span>Iryna Vynnytska.</span>
+                    A computing science student in University of Glasgow.
+                </h1>
+                <p>I’m passionate about building creative, practical software solutions and constantly exploring new technologies to grow as a developer.</p>
+                <div class="btnCont">
+                    <a href="Iryna_Vynnytska.pdf" download class="mainBtn">
+                        <span class="btnText">Download CV</span>
+                        <span class="btn-icon"> <i class="fa-solid fa-file-arrow-down"></i> </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="section sec2 about" id="about">
+            <div class="mainTitle">
+                <h2>About <span>me</span><span class="bgText">experience</span></h2>
+            </div>
+            <div class="aboutContainer">
+                <div class="leftAbout">
+                    <h4 class="skillTitle" >Information about me</h4>
+                    <p>My academic journey and personal projects have given me experience in HTML, CSS, JavaScript, Python, Java, Django, and C, as well as a growing interest in full-stack development and data-driven applications. <br>
+                    I would describe myself as curious, resilient, and detail-oriented. I love tackling complex challenges, whether that means debugging tricky code or designing user-friendly applications. Collaboration is important to me—I enjoy learning from others, sharing knowledge, and working as part of a team. <br>
+                    My long-term goal is to expand my expertise in software engineering and cybersecurity, contribute to impactful projects, and keep learning every step of the way.</p>
+                </div>
+            </div>
+            <div class="aboutSkills">
+                <h4 class="skillTitle">My Skills</h4>
+                <div class="skills">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Python</p>
+                    <p>Java</p>
+                    <p>Django</p>
+                    <p>Linux</p>
+                    <p>GitHub</p>
+                </div>
+            </div>
+            <div class="certificates">
+                <embed src="img/HTMLCSS certificate.pdf" alt="" class="certificate">
+                <embed src="img/JavaScriptcourse certificate.pdf" alt="" class="certificate">
+            </div>
+        </section>
+        <section class="section sec3 portfolio" id="portfolio">
+        <div class="mainTitle">
+            <h2>My <span>Portfolio</span><span class="bgText">My Work</span></h2>
+            <p class="portfText">Here is some of my work that I have done.</p>
+
+            <div class="portfolios">
+            <!-- Item 1 -->
+            <div class="portfolioItem">
+                <img src="img/Inqpal.png" alt="Project screenshot">
+                <div class="hoverItem">
+                <h3>Project Source</h3>
+                <div class="icons">
+                    <a href="https://github.com/2884069/InqPal" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+                </div>
+                <div>
+                    <h5>A team project</h5>
+                    <p>built a secure authentication system (signup/login) 
+                in Django with unit tests, integrating Python, HTML, CSS. Designed UI in <br>
+                Figma and collaborated in a team of 5, practicing Git-based version control.</p>
+                </div>
+            </div>
+
+            <div class="portfolioItem">
+                <img src="img/weather_forecast.png" alt="Another project">
+                <div class="hoverItem">
+                <h3>Project Source</h3>
+                <div class="icons">
+                    <a href="https://github.com/IrynaVynnytska/weather_app" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+                </div>
+                <div>
+                    <h5>A weather forecast app</h5>
+                    <p> created a responsive weather forecast app <br>
+                    using public API. Implemented JavaScript fetch calls to display real-time <br>
+                    weather dynamically.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <div class="controlls">
+        <div class="control cont1 activeBtn" data-id="home"> <i class="fa-solid fa-house"></i> </div>
+        <div class="control cont2 " data-id="about"> <i class="fa-solid fa-user-tie"></i> </div>
+        <div class="control cont3 " data-id="portfolio"> <i class="fa-solid fa-briefcase"></i> </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
